@@ -1,0 +1,20 @@
+plugins {
+    id 'com.android.application'
+    id 'kotlin-android'
+}
+
+android {
+    compileSdkVersion 33
+    defaultConfig {
+        applicationId "com.homedesk.tv"
+        minSdkVersion 21
+        targetSdkVersion 33
+    }
+}
+
+dependencies {
+    // Ktor pour le serveur WebSocket
+    implementation "io.ktor:ktor-server-cio:2.3.0"
+    implementation "io.ktor:ktor-server-websockets:2.3.0"
+    implementation "org.jetbrains.kotlinx:kotlinx-coroutines-android:1.6.4"
+}
